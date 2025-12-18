@@ -1,9 +1,12 @@
 # Python Generators – Advanced Data Processing
 
 ## Project Overview
-This project demonstrates advanced usage of Python generators to efficiently handle large datasets, stream SQL data, process records in batches, lazily load paginated results, and compute aggregate values using minimal memory.
+This project demonstrates advanced usage of Python generators to efficiently
+handle large datasets, stream SQL data, process records in batches, lazily load
+paginated results, and compute aggregate values using minimal memory.
 
-The project integrates Python with MySQL and applies generator-based solutions to simulate real-world data streaming scenarios.
+The project integrates Python with MySQL and applies generator-based solutions
+to simulate real-world data streaming scenarios.
 
 ---
 
@@ -18,33 +21,19 @@ The project integrates Python with MySQL and applies generator-based solutions t
 ---
 
 ## Technologies Used
-- Python 3.x
+- Python 3
 - MySQL
 - SQL
 - Git & GitHub
 
 ---
 
-## Tasks Breakdown
-
-### Task 0: Database Setup
-- Created MySQL database `ALX_prodev`
-- Created `user_data` table
-- Seeded data from CSV file
-
-### Task 1: Stream Users Generator
-- Generator streams SQL rows one by one
-
-### Task 2: Batch Processing
-- Fetch users in batches
-- Filter users above age 25
-
-### Task 3: Lazy Pagination
-- Generator loads paginated results on demand
-
-### Task 4: Memory-Efficient Aggregation
-- Generator streams user ages
-- Average calculated without loading entire dataset
+## Tasks
+- Task 0: Database setup and seeding
+- Task 1: Stream users one by one
+- Task 2: Batch processing
+- Task 3: Lazy pagination
+- Task 4: Memory-efficient aggregation
 
 ---
 
